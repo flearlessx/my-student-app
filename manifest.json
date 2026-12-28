@@ -1,0 +1,12 @@
+
+{
+  "name": "My Study App",
+  "short_name": "My Study",
+  "description": "BCA Study Material and Learning App",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb"
+}

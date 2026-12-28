@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Study App | BCA Semester 1</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
 </head>
 <body>
 <header class="hero">
@@ -37,5 +38,18 @@
 </main>
 <footer>© 2026 My Study App • BCA Semester 1</footer>
 <script src="script.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./sw.js")
+      .then(function () {
+        console.log("Service Worker Registered!");
+      })
+      .catch(function (error) {
+        console.log("Service Worker Error:", error);
+      });
+  });
+}
+</script>
 </body>
 </html>
