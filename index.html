@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Study App | BCA Semester 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="brand">📚 My Study App</div>
+  <p>Learn Today, Lead Tomorrow</p>
+  <span>BCA Semester 1 • Hindi + English</span>
+</header>
+
+<section class="welcome">
+  <h1>Welcome, Student!</h1>
+  <p>अपने BCA Semester 1 के Subjects, Chapters और Study Material एक जगह पढ़ें।</p>
+  <input id="searchBox" type="search" placeholder="Search subject or chapter..." oninput="searchStudy()">
+</section>
+
+<main>
+  <section class="panel">
+    <div class="section-heading">
+      <div><h2>Choose a Subject</h2><p>अपना विषय चुनें</p></div>
+      <button class="light-btn" onclick="showHome()">Home</button>
+    </div>
+    <div id="subjectGrid" class="grid"></div>
+  </section>
+  <section id="study-content" class="panel content-panel">
+    <div class="empty-state">
+      <div class="big-icon">📖</div>
+      <h2>Start Learning</h2>
+      <p>ऊपर से कोई Subject चुनें। फिर Chapter और Notes / Questions / MCQ चुनें।</p>
+    </div>
+  </section>
+</main>
+<footer>© 2026 My Study App • BCA Semester 1</footer>
+<script src="script.js"></script>
+</body>
+</html>
